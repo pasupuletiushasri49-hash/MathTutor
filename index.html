@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Math Tutor AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>Math Tutor AI</h2>
+
+<button onclick="showSection('home')">🏠 Home</button>
+
+<button onclick="showSection('learn')">📚 Learn</button>
+
+<button onclick="showSection('visualize')">📈 Visualize</button>
+
+<button onclick="showSection('quiz')">📝 Quiz</button>
+
+<button onclick="showSection('solver')">💡 Solver</button>
+
+<button onclick="showSection('ai')">🤖 AI Tutor</button>
+
+<button onclick="showSection('progress')">🏆 Progress</button>
+
+<button onclick="toggleTheme()">🌙 Theme</button>
+
+</div>
+
+<div class="main">
+
+<!-- HOME -->
+
+<div id="home" class="section">
+
+<h1>Welcome to Math Tutor AI</h1>
+
+<p>
+Learn, practice, visualize and solve quadratic equations intelligently.
+</p>
+
+</div>
+
+<!-- LEARN -->
+
+<div id="learn" class="section hidden">
+
+<h1>📚 Learn Quadratic Equations</h1>
+
+<div class="card-container">
+
+<div class="lesson-card">
+<h3>Introduction</h3>
+<p>Learn basics of quadratic equations.</p>
+</div>
+
+<div class="lesson-card">
+<h3>Factorization</h3>
+<p>Solve equations using factors.</p>
+</div>
+
+<div class="lesson-card">
+<h3>Quadratic Formula</h3>
+<p>Use formula to find roots.</p>
+</div>
+
+<div class="lesson-card">
+<h3>Discriminant</h3>
+<p>Understand nature of roots.</p>
+</div>
+
+<div class="lesson-card">
+<h3>Completing Square</h3>
+<p>Convert to perfect square form.</p>
+</div>
+
+<div class="lesson-card">
+<h3>Applications</h3>
+<p>Learn real-life applications.</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- VISUALIZE -->
+
+<div id="visualize" class="section hidden">
+
+<h1>📈 Graph Visualization</h1>
+
+<input id="graphA" placeholder="Enter a">
+
+<input id="graphB" placeholder="Enter b">
+
+<input id="graphC" placeholder="Enter c">
+
+<button onclick="drawGraph()">
+Update Graph
+</button>
+
+<canvas id="graph"></canvas>
+
+</div>
+
+<!-- QUIZ -->
+
+<div id="quiz" class="section hidden">
+
+<h1>📝 Practice Quiz</h1>
+
+<p id="timer">
+Time: 15
+</p>
+
+<p id="question"></p>
+
+<button id="op0" onclick="checkQuiz(0)"></button>
+
+<button id="op1" onclick="checkQuiz(1)"></button>
+
+<button id="op2" onclick="checkQuiz(2)"></button>
+
+<p id="scoreText">
+Score: 0
+</p>
+
+</div>
+
+<!-- SOLVER -->
+
+<div id="solver" class="section hidden">
+
+<h1>💡 Step-by-Step Solver</h1>
+
+<input id="a" placeholder="Enter a">
+
+<input id="b" placeholder="Enter b">
+
+<input id="c" placeholder="Enter c">
+
+<button onclick="solve()">
+Solve Equation
+</button>
+
+<button onclick="generateEquation()">
+Generate Random Equation
+</button>
+
+<p id="solution"></p>
+
+</div>
+
+<!-- AI -->
+
+<div id="ai" class="section hidden">
+
+<h1>🤖 AI Tutor</h1>
+
+<p id="aiStatus">
+🟢 AI Connected
+</p>
+
+<textarea
+id="aiInput"
+placeholder="Ask any question about quadratic equations">
+</textarea>
+
+<button onclick="askAI()">
+Ask AI
+</button>
+
+<button onclick="startVoice()">
+🎤 Speak
+</button>
+
+<p id="output"></p>
+
+</div>
+
+<!-- PROGRESS -->
+
+<div id="progress" class="section hidden">
+
+<h1>🏆 Progress</h1>
+
+<p id="level">
+Beginner
+</p>
+
+<div class="progress-bar">
+
+<div
+id="progressFill"
+class="progress-fill">
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
